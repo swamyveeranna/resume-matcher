@@ -1,6 +1,0 @@
-streamlit>=1.40
-scikit-learn
-pypdf
-nltk
-pandas
-pytest
